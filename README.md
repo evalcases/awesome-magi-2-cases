@@ -12,7 +12,7 @@ The best real-world MAGI-2 outputs people posted, picked by [EvalCases](https://
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/8co28-magi-2-apex-sister"><img src="assets/thumbs/8co28-magi-2-apex-sister.jpg" width="200" alt="MAGI-2 APEX Brother's Sister Situational"></a><br><a href="cases/8co28-magi-2-apex-sister.md">MAGI-2 APEX Brother's Sister Situational</a> · 👍 3.4k</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/desolives404-magi2-owen-birthday"><img src="assets/thumbs/desolives404-magi2-owen-birthday.jpg" width="200" alt="MAGI-2 Owen Birthday Short"></a><br><a href="cases/desolives404-magi2-owen-birthday.md">MAGI-2 Owen Birthday Short</a> · 👍 1.7k</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pie-highsugar-magi-2-tokyo-drift"><img src="assets/thumbs/pie-highsugar-magi-2-tokyo-drift.jpg" width="200" alt="MAGI-2 Character-Sheet Tokyo Drift Test"></a><br><a href="cases/pie-highsugar-magi-2-tokyo-drift.md">MAGI-2 Character-Sheet Tokyo Drift Test</a> · 👍 552</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pie-highsugar-magi-2-tokyo-drift"><img src="assets/thumbs/pie-highsugar-magi-2-tokyo-drift.jpg" width="200" alt="MAGI-2 Character-Sheet Tokyo Drift Test"></a><br><a href="cases/pie-highsugar-magi-2-tokyo-drift.md">MAGI-2 Character-Sheet Tokyo Drift Test</a> · 👍 568</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/magi-2-car-kiss"><img src="assets/thumbs/magi-2-car-kiss.jpg" width="200" alt="MAGI-2 车内亲吻短片"></a><br><a href="cases/magi-2-car-kiss.md">MAGI-2 车内亲吻短片</a> · 👍 532</td>
 </tr>
 <tr>
