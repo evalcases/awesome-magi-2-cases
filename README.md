@@ -1,10 +1,10 @@
 # Awesome MAGI-2 cases
 
-The best real-world MAGI-2 outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
+The best real-world MAGI-2 outputs people posted, picked by [VibeBench](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
 **Vendor:** Sand AI  
 **Released:** 2026-08-05  
-**On EvalCases:** https://www.evalcases.com/models/magi-2
+**On VibeBench:** https://www.evalcases.com/models/magi-2
 
 ## Cases (8)
 
@@ -35,7 +35,7 @@ MAGI-2 side by side with other models. Each comparison also appears in the other
 
 ## What gets in
 
-Only good cases: ones EvalCases marked amazing or featured, or whose original post earned at least 100 points (likes + 2 × bookmarks).
+Only good cases: ones VibeBench marked amazing or featured, or whose original post earned at least 100 points (likes + 2 × bookmarks).
 
 ## Credit and removal
 

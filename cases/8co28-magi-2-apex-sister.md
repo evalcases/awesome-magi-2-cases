@@ -1,6 +1,6 @@
 # MAGI-2 APEX Brother's Sister Situational
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/8co28-magi-2-apex-sister
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/8co28-magi-2-apex-sister
 
 8co28 posted an AI situational voice short about an APEX player's sister, made with MAGI-2.
 
@@ -13,11 +13,11 @@
 
 ## Output
 
-[![MAGI-2 APEX Brother's Sister Situational — watch on EvalCases](https://files.evalcases.com/cases/8co28-magi-2-apex-sister/x-image-690c9af3f02c.jpg)](https://www.evalcases.com/cases/8co28-magi-2-apex-sister)
+[![MAGI-2 APEX Brother's Sister Situational — watch on VibeBench](https://files.evalcases.com/cases/8co28-magi-2-apex-sister/x-image-690c9af3f02c.jpg)](https://www.evalcases.com/cases/8co28-magi-2-apex-sister)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/8co28-magi-2-apex-sister)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/8co28-magi-2-apex-sister)
 
 ---
-[Original post](https://x.com/8co28/status/2129577501425127586) by @8co28 · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/8co28-magi-2-apex-sister)
+[Original post](https://x.com/8co28/status/2129577501425127586) by @8co28 · added to VibeBench on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/8co28-magi-2-apex-sister)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-magi-2-cases/issues/new)._

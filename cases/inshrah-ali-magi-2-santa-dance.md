@@ -1,6 +1,6 @@
 # MAGI-2: Santa Owns the Dance Floor
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/inshrah-ali-magi-2-santa-dance
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/inshrah-ali-magi-2-santa-dance
 
 Inshrah_ali_ used MAGI-2 to make a Christmas party short in which Santa comes to own the dance floor rather than deliver presents.
 
@@ -13,11 +13,11 @@ Inshrah_ali_ used MAGI-2 to make a Christmas party short in which Santa comes to
 
 ## Output
 
-[![MAGI-2: Santa Owns the Dance Floor — watch on EvalCases](https://files.evalcases.com/cases/inshrah-ali-magi-2-santa-dance/x-image-5da67405b207.jpg)](https://www.evalcases.com/cases/inshrah-ali-magi-2-santa-dance)
+[![MAGI-2: Santa Owns the Dance Floor — watch on VibeBench](https://files.evalcases.com/cases/inshrah-ali-magi-2-santa-dance/x-image-5da67405b207.jpg)](https://www.evalcases.com/cases/inshrah-ali-magi-2-santa-dance)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/inshrah-ali-magi-2-santa-dance)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/inshrah-ali-magi-2-santa-dance)
 
 ---
-[Original post](https://x.com/Inshrah_ali_/status/2129803609353171000) by @Inshrah_ali_ · added to EvalCases on 2026-12-07 · [View on evalcases.com](https://www.evalcases.com/cases/inshrah-ali-magi-2-santa-dance)
+[Original post](https://x.com/Inshrah_ali_/status/2129803609353171000) by @Inshrah_ali_ · added to VibeBench on 2026-12-07 · [View on evalcases.com](https://www.evalcases.com/cases/inshrah-ali-magi-2-santa-dance)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-magi-2-cases/issues/new)._
