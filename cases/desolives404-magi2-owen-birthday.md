@@ -13,9 +13,9 @@ desolives404 posted a birthday congratulations short for Owen, tagged MAGI2, in 
 
 ## Output
 
-[![MAGI-2 Owen Birthday Short — play on EvalCases](https://files.evalcases.com/cases/desolives404-magi2-owen-birthday/x-image-4faafaf7b40a.jpg)](https://www.evalcases.com/cases/desolives404-magi2-owen-birthday)
+[![MAGI-2 Owen Birthday Short — watch on EvalCases](https://files.evalcases.com/cases/desolives404-magi2-owen-birthday/x-image-4faafaf7b40a.jpg)](https://www.evalcases.com/cases/desolives404-magi2-owen-birthday)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/desolives404-magi2-owen-birthday) · [Video file](https://files.evalcases.com/cases/desolives404-magi2-owen-birthday/x-video-549425b05379.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/desolives404-magi2-owen-birthday)
 
 ---
 [Original post](https://x.com/desolives404/status/2129599298207936680) by @desolives404 · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/desolives404-magi2-owen-birthday)

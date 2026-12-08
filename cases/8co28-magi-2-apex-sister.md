@@ -13,9 +13,9 @@
 
 ## Output
 
-[![MAGI-2 APEX Brother's Sister Situational — play on EvalCases](https://files.evalcases.com/cases/8co28-magi-2-apex-sister/x-image-690c9af3f02c.jpg)](https://www.evalcases.com/cases/8co28-magi-2-apex-sister)
+[![MAGI-2 APEX Brother's Sister Situational — watch on EvalCases](https://files.evalcases.com/cases/8co28-magi-2-apex-sister/x-image-690c9af3f02c.jpg)](https://www.evalcases.com/cases/8co28-magi-2-apex-sister)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/8co28-magi-2-apex-sister) · [Video file](https://files.evalcases.com/cases/8co28-magi-2-apex-sister/x-video-7b660a0b5503.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/8co28-magi-2-apex-sister)
 
 ---
 [Original post](https://x.com/8co28/status/2129577501425127586) by @8co28 · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/8co28-magi-2-apex-sister)

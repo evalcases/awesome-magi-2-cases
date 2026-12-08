@@ -81,9 +81,9 @@ image1 は主人公。顔、髪型、体型、衣装、靴は、この画像に�
 
 ## Side-by-side output
 
-[![Wan3.0 vs MAGI-2 Posing Burst Fashion Film — play on EvalCases](https://files.evalcases.com/cases/ai-lifehack55-wan3-0-vs-magi-2-posing-burst/x-image-b31b32259e62.jpg)](https://www.evalcases.com/cases/ai-lifehack55-wan3-0-vs-magi-2-posing-burst)
+[![Wan3.0 vs MAGI-2 Posing Burst Fashion Film — watch on EvalCases](https://files.evalcases.com/cases/ai-lifehack55-wan3-0-vs-magi-2-posing-burst/x-image-b31b32259e62.jpg)](https://www.evalcases.com/cases/ai-lifehack55-wan3-0-vs-magi-2-posing-burst)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/ai-lifehack55-wan3-0-vs-magi-2-posing-burst) · [Video file](https://files.evalcases.com/cases/ai-lifehack55-wan3-0-vs-magi-2-posing-burst/x-video-1c534126a627.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/ai-lifehack55-wan3-0-vs-magi-2-posing-burst)
 
 ## What the author said
 

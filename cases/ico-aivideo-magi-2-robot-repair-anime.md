@@ -13,9 +13,9 @@ A test shot of a robot-repair-shop anime scene generated with MAGI-2. Dialogue a
 
 ## Output
 
-[![MAGI-2 Robot Repair Shop Anime Test Scene — play on EvalCases](https://files.evalcases.com/cases/ico-aivideo-magi-2-robot-repair-anime/x-image-799e91c0d7ea.jpg)](https://www.evalcases.com/cases/ico-aivideo-magi-2-robot-repair-anime)
+[![MAGI-2 Robot Repair Shop Anime Test Scene — watch on EvalCases](https://files.evalcases.com/cases/ico-aivideo-magi-2-robot-repair-anime/x-image-799e91c0d7ea.jpg)](https://www.evalcases.com/cases/ico-aivideo-magi-2-robot-repair-anime)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/ico-aivideo-magi-2-robot-repair-anime) · [Video file](https://files.evalcases.com/cases/ico-aivideo-magi-2-robot-repair-anime/x-video-26fc3361f12b.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/ico-aivideo-magi-2-robot-repair-anime)
 
 **Note:** 对白和音效是后来用 Seed Audio 1.5 配上的，视觉模型是 MAGI-2。
 

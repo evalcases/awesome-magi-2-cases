@@ -19,7 +19,9 @@
 
 ## Output
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/magi-2-car-kiss) · [Video file](https://files.evalcases.com/cases/magi-2-car-kiss/x-video-9d26c8461cbd.mp4)
+[![MAGI-2 车内亲吻短片 — watch on EvalCases](https://files.evalcases.com/cases/magi-2-car-kiss/cover-ae6aedbe0068.jpg)](https://www.evalcases.com/cases/magi-2-car-kiss)
+
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/magi-2-car-kiss)
 
 ---
 [Original post](https://x.com/johnAGI168/status/2128512041275044350) by @johnAGI168 · added to EvalCases on 2026-12-03 · [View on evalcases.com](https://www.evalcases.com/cases/magi-2-car-kiss)

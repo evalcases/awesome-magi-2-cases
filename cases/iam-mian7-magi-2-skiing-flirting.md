@@ -13,9 +13,9 @@ iam_mian7 created a MAGI-2 short on Budgetpixel about someone whose skiing skill
 
 ## Output
 
-[![MAGI-2 Skiing Skills Zero, Flirting Ten — play on EvalCases](https://files.evalcases.com/cases/iam-mian7-magi-2-skiing-flirting/x-image-71974c6c23d4.jpg)](https://www.evalcases.com/cases/iam-mian7-magi-2-skiing-flirting)
+[![MAGI-2 Skiing Skills Zero, Flirting Ten — watch on EvalCases](https://files.evalcases.com/cases/iam-mian7-magi-2-skiing-flirting/x-image-71974c6c23d4.jpg)](https://www.evalcases.com/cases/iam-mian7-magi-2-skiing-flirting)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/iam-mian7-magi-2-skiing-flirting) · [Video file](https://files.evalcases.com/cases/iam-mian7-magi-2-skiing-flirting/x-video-1d6d12a0eefd.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/iam-mian7-magi-2-skiing-flirting)
 
 ---
 [Original post](https://x.com/iam_mian7/status/2129515689040105802) by @iam_mian7 · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/iam-mian7-magi-2-skiing-flirting)
