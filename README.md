@@ -20,11 +20,11 @@ The best real-world MAGI-2 outputs people posted, picked by [VibeBench](https://
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/dripxel-magi-2-higgs-candy-temple-story"><img src="assets/thumbs/dripxel-magi-2-higgs-candy-temple-story.jpg" width="200" alt="MAGI-2: Higgs Candy Temple Story"></a><br><a href="cases/dripxel-magi-2-higgs-candy-temple-story.md">MAGI-2: Higgs Candy Temple Story</a> · 👍 428</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/iam-mian7-magi-2-skiing-flirting"><img src="assets/thumbs/iam-mian7-magi-2-skiing-flirting.jpg" width="200" alt="MAGI-2 Skiing Skills Zero, Flirting Ten"></a><br><a href="cases/iam-mian7-magi-2-skiing-flirting.md">MAGI-2 Skiing Skills Zero, Flirting Ten</a> · 👍 251</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ico-aivideo-magi-2-robot-repair-anime"><img src="assets/thumbs/ico-aivideo-magi-2-robot-repair-anime.jpg" width="200" alt="MAGI-2 Robot Repair Shop Anime Test Scene"></a><br><a href="cases/ico-aivideo-magi-2-robot-repair-anime.md">MAGI-2 Robot Repair Shop Anime Test Scene</a> · 👍 132</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/inshrah-ali-magi-2-santa-dance"><img src="assets/thumbs/inshrah-ali-magi-2-santa-dance.jpg" width="200" alt="MAGI-2: Santa Owns the Dance Floor"></a><br><a href="cases/inshrah-ali-magi-2-santa-dance.md">MAGI-2: Santa Owns the Dance Floor</a> · 👍 199</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ico-aivideo-magi-2-robot-repair-anime"><img src="assets/thumbs/ico-aivideo-magi-2-robot-repair-anime.jpg" width="200" alt="MAGI-2 Robot Repair Shop Anime Test Scene"></a><br><a href="cases/ico-aivideo-magi-2-robot-repair-anime.md">MAGI-2 Robot Repair Shop Anime Test Scene</a> · 👍 124</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/iamrealsnow-magi-2-boss-kick"><img src="assets/thumbs/iamrealsnow-magi-2-boss-kick.jpg" width="200" alt="MAGI-2 Boss Fight Ended With One Kick"></a><br><a href="cases/iamrealsnow-magi-2-boss-kick.md">MAGI-2 Boss Fight Ended With One Kick</a> · 👍 113</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/iamrealsnow-magi-2-boss-kick"><img src="assets/thumbs/iamrealsnow-magi-2-boss-kick.jpg" width="200" alt="MAGI-2 Boss Fight Ended With One Kick"></a><br><a href="cases/iamrealsnow-magi-2-boss-kick.md">MAGI-2 Boss Fight Ended With One Kick</a> · 👍 114</td>
 </tr>
 </table>
 

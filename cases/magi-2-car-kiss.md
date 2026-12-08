@@ -19,7 +19,7 @@
 
 ## Output
 
-[![MAGI-2 车内亲吻短片 — watch on VibeBench](https://files.evalcases.com/cases/magi-2-car-kiss/cover-ae6aedbe0068.jpg)](https://www.evalcases.com/cases/magi-2-car-kiss)
+[![MAGI-2 车内亲吻短片 — watch on VibeBench](https://files.evalcases.com/cases/magi-2-car-kiss/poster-43e926972137.jpg)](https://www.evalcases.com/cases/magi-2-car-kiss)
 
 ▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/magi-2-car-kiss)
 
