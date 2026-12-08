@@ -1,3 +1,5 @@
+<a href="https://www.evalcases.com/models/magi-2"><img src="assets/banner.png" width="100%" alt="MAGI-2 examples &amp; prompts on VibeBench"></a>
+
 # Awesome MAGI-2 cases: examples & prompts
 
 The best real-world MAGI-2 outputs people posted, picked by [VibeBench](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
