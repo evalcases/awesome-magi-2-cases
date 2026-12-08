@@ -1,0 +1,27 @@
+# MAGI-2 车内亲吻短片
+
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/magi-2-car-kiss
+
+作者用 MAGI-2 最新四视图试做了一段车内亲吻短片。
+
+| | |
+|---|---|
+| Model | [MAGI-2](../README.md) |
+| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Author | [@johnAGI168](https://x.com/johnAGI168) |
+| Original post | 115k views · 532 likes · 29 reposts · 2 replies (as of 2026-12-07) |
+
+## Prompt
+
+```text
+未提供
+```
+
+## Output
+
+▶ [Watch on EvalCases](https://www.evalcases.com/cases/magi-2-car-kiss) · [Video file](https://files.evalcases.com/cases/magi-2-car-kiss/x-video-9d26c8461cbd.mp4)
+
+---
+[Original post](https://x.com/johnAGI168/status/2128512041275044350) by @johnAGI168 · added to EvalCases on 2026-12-03 · [View on evalcases.com](https://www.evalcases.com/cases/magi-2-car-kiss)
+
+_The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-magi-2-cases/issues/new)._
