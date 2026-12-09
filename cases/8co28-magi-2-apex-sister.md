@@ -9,7 +9,7 @@
 | Model | [MAGI-2](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@8co28](https://x.com/8co28) |
-| Original post | 101k views · 3.4k likes · 140 reposts · 1.4k bookmarks · 1 replies (as of 2026-12-08) |
+| Original post | 104k views · 3.4k likes · 142 reposts · 1.4k bookmarks · 1 replies (as of 2026-12-09) |
 
 ## Output
 

@@ -9,7 +9,7 @@ iam_mian7 created a MAGI-2 short on Budgetpixel about someone whose skiing skill
 | Model | [MAGI-2](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@iam_mian7](https://x.com/iam_mian7) |
-| Original post | 21k views · 251 likes · 10 reposts · 7 bookmarks · 76 replies (as of 2026-12-08) |
+| Original post | 21k views · 253 likes · 10 reposts · 7 bookmarks · 78 replies (as of 2026-12-09) |
 
 ## Output
 

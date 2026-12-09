@@ -9,7 +9,7 @@ Inshrah_ali_ used MAGI-2 to make a Christmas party short in which Santa comes to
 | Model | [MAGI-2](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Inshrah_ali_](https://x.com/Inshrah_ali_) |
-| Original post | 2k views · 199 likes · 10 reposts · 18 replies (as of 2026-12-07) |
+| Original post | 23k views · 355 likes · 12 reposts · 23 bookmarks · 27 replies (as of 2026-12-08) |
 
 ## Output
 
