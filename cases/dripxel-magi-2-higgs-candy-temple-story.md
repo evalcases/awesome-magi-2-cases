@@ -9,7 +9,7 @@ _Dripxel tested MAGI-2 on Higgsfield with a short story: a young man enters a te
 | Model | [MAGI-2](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@_Dripxel](https://x.com/_Dripxel) |
-| Original post | 29k views · 428 likes · 55 reposts · 0 bookmarks · 309 replies (as of 2026-12-08) |
+| Original post | 73k views · 565 likes · 74 reposts · 4 bookmarks · 335 replies (as of 2026-12-09) |
 
 ## Output
 
