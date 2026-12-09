@@ -1,6 +1,6 @@
 # Wan3.0 vs MAGI-2 Posing Burst Fashion Film
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/ai-lifehack55-wan3-0-vs-magi-2-posing-burst
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/ai-lifehack55-wan3-0-vs-magi-2-posing-burst
 
 ai_lifehack55 compared Wan3.0 and MAGI-2 on the same posing-burst fashion-film prompt, with the first half of the video labeled SJinn WAN3.0 and the second half SJinn MAGI-2.
 
@@ -81,15 +81,15 @@ image1 は主人公。顔、髪型、体型、衣装、靴は、この画像に�
 
 ## Side-by-side output
 
-[![Wan3.0 vs MAGI-2 Posing Burst Fashion Film — watch on VibeBench](https://files.evalcases.com/cases/ai-lifehack55-wan3-0-vs-magi-2-posing-burst/x-image-b31b32259e62.jpg)](https://www.evalcases.com/cases/ai-lifehack55-wan3-0-vs-magi-2-posing-burst)
+[![Wan3.0 vs MAGI-2 Posing Burst Fashion Film — watch on EvalCases](https://files.evalcases.com/cases/ai-lifehack55-wan3-0-vs-magi-2-posing-burst/x-image-b31b32259e62.jpg)](https://www.evalcases.com/cases/ai-lifehack55-wan3-0-vs-magi-2-posing-burst)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/ai-lifehack55-wan3-0-vs-magi-2-posing-burst)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/ai-lifehack55-wan3-0-vs-magi-2-posing-burst)
 
 ## What the author said
 
 > WAN3.0で調整、MAGI-2と比較
 
 ---
-[Original post](https://x.com/ai_lifehack55/status/2129527055629140150) by @ai_lifehack55 · added to VibeBench on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/ai-lifehack55-wan3-0-vs-magi-2-posing-burst)
+[Original post](https://x.com/ai_lifehack55/status/2129527055629140150) by @ai_lifehack55 · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/ai-lifehack55-wan3-0-vs-magi-2-posing-burst)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-magi-2-cases/issues/new)._

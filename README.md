@@ -1,14 +1,14 @@
-<a href="https://www.evalcases.com/models/magi-2"><img src="assets/banner.png" width="100%" alt="MAGI-2 examples &amp; prompts on VibeBench"></a>
+<a href="https://www.evalcases.com/models/magi-2"><img src="assets/banner.png" width="100%" alt="MAGI-2 examples &amp; prompts on EvalCases"></a>
 
 # Awesome MAGI-2 cases: examples & prompts
 
-The best real-world MAGI-2 outputs people posted, picked by [VibeBench](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
+The best real-world MAGI-2 outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
 **Vendor:** Sand AI  
 **Released:** 2026-08-05  
-**On VibeBench:** https://www.evalcases.com/models/magi-2
+**On EvalCases:** https://www.evalcases.com/models/magi-2
 
-## Cases (15)
+## Cases (11)
 
 <table>
 <tr>
@@ -27,12 +27,6 @@ The best real-world MAGI-2 outputs people posted, picked by [VibeBench](https://
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/iamsofiaijaz-magi-2-mothers-love-desert"><img src="assets/thumbs/iamsofiaijaz-magi-2-mothers-love-desert.jpg" width="200" alt="Magi 2: A Mother's Love in the Desert"></a><br><a href="cases/iamsofiaijaz-magi-2-mothers-love-desert.md">Magi 2: A Mother's Love in the Desert</a> · 👍 195</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ico-aivideo-magi-2-robot-repair-anime"><img src="assets/thumbs/ico-aivideo-magi-2-robot-repair-anime.jpg" width="200" alt="MAGI-2 Robot Repair Shop Anime Test Scene"></a><br><a href="cases/ico-aivideo-magi-2-robot-repair-anime.md">MAGI-2 Robot Repair Shop Anime Test Scene</a> · 👍 132</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/iamrealsnow-magi-2-boss-kick"><img src="assets/thumbs/iamrealsnow-magi-2-boss-kick.jpg" width="200" alt="MAGI-2 Boss Fight Ended With One Kick"></a><br><a href="cases/iamrealsnow-magi-2-boss-kick.md">MAGI-2 Boss Fight Ended With One Kick</a> · 👍 114</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/yaya90n5-magi-2-pancake-gyaruko"><img src="assets/thumbs/yaya90n5-magi-2-pancake-gyaruko.jpg" width="200" alt="MAGI-2: Gyaru-ko Making Pancakes Morning Greeting"></a><br><a href="cases/yaya90n5-magi-2-pancake-gyaruko.md">MAGI-2: Gyaru-ko Making Pancakes Morning Greeting</a> · 👍 79</td>
-</tr>
-<tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ai-girl-design-magi2-mobile-game-ad"><img src="assets/thumbs/ai-girl-design-magi2-mobile-game-ad.jpg" width="200" alt="MAGI-2 Mobile Game Ad-Style Short"></a><br><a href="cases/ai-girl-design-magi2-mobile-game-ad.md">MAGI-2 Mobile Game Ad-Style Short</a> · 👍 65</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/wquguru-magi-2-tokyo-magic-mirror-van"><img src="assets/thumbs/wquguru-magi-2-tokyo-magic-mirror-van.jpg" width="200" alt="MAGI-2 Tokyo Street Comedy 魔镜号"></a><br><a href="cases/wquguru-magi-2-tokyo-magic-mirror-van.md">MAGI-2 Tokyo Street Comedy 魔镜号</a> · 👍 29</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/lgwny0120-magi-2-turkey-kitchen-short"><img src="assets/thumbs/lgwny0120-magi-2-turkey-kitchen-short.jpg" width="200" alt="MAGI-2: Stuffing a Turkey, Then a Hug in the Kitchen"></a><br><a href="cases/lgwny0120-magi-2-turkey-kitchen-short.md">MAGI-2: Stuffing a Turkey, Then a Hug in the Kitchen</a> · 👍 15</td>
 </tr>
 </table>
 
@@ -50,7 +44,7 @@ MAGI-2 side by side with other models. Each comparison also appears in the other
 
 ## What gets in
 
-Only good cases: ones VibeBench marked amazing or featured, or whose original post earned at least 100 points (likes + 2 × bookmarks).
+Only good cases: ones EvalCases marked amazing or featured, or whose original post earned at least 100 points (likes + 2 × bookmarks).
 
 ## Credit and removal
 
