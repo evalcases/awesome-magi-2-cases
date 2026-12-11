@@ -36,7 +36,7 @@ The best real-world MAGI-2 outputs people posted, picked by [EvalCases](https://
 </tr>
 </table>
 
-## Comparisons (3)
+## Comparisons (4)
 
 MAGI-2 side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -45,6 +45,7 @@ MAGI-2 side by side with other models. Each comparison also appears in the other
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ai-lifehack55-wan3-0-vs-magi-2-posing-burst"><img src="assets/thumbs/ai-lifehack55-wan3-0-vs-magi-2-posing-burst.jpg" width="200" alt="Wan3.0 vs MAGI-2 Posing Burst Fashion Film"></a><br><a href="comparisons/ai-lifehack55-wan3-0-vs-magi-2-posing-burst.md">Wan3.0 vs MAGI-2 Posing Burst Fashion Film</a> · 👍 188</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/thanksgiving-turkey-heist-comparison"><img src="assets/thumbs/thanksgiving-turkey-heist-comparison.jpg" width="200" alt="Thanksgiving Turkey Heist Comparison"></a><br><a href="comparisons/thanksgiving-turkey-heist-comparison.md">Thanksgiving Turkey Heist Comparison</a> · 👍 91</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/nicravesh-happywan-vs-magi-2-street-vortex"><img src="assets/thumbs/nicravesh-happywan-vs-magi-2-street-vortex.jpg" width="200" alt="HappyWan vs MAGI-2: Street Water Vortex"></a><br><a href="comparisons/nicravesh-happywan-vs-magi-2-street-vortex.md">HappyWan vs MAGI-2: Street Water Vortex</a> · 👍 75</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ddjcxx-happywan-magi-2-seedance-flash-stacked"><img src="assets/thumbs/ddjcxx-happywan-magi-2-seedance-flash-stacked.jpg" width="200" alt="HappyWan vs MAGI-2 vs Seedance 2.5 Flash: same prompt"></a><br><a href="comparisons/ddjcxx-happywan-magi-2-seedance-flash-stacked.md">HappyWan vs MAGI-2 vs Seedance 2.5 Flash: same prompt</a> · 👍 8</td>
 </tr>
 </table>
 
