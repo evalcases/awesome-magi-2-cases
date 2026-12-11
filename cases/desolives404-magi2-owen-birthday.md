@@ -7,7 +7,7 @@ desolives404 posted a birthday congratulations short for Owen, tagged MAGI2, in 
 | | |
 |---|---|
 | Model | [MAGI-2](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@desolives404](https://x.com/desolives404) |
 | Original post | 78k views · 2.1k likes · 198 reposts · 754 bookmarks · 17 replies (as of 2026-12-09) |
 

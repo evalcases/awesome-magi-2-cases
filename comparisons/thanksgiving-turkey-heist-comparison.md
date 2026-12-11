@@ -7,7 +7,7 @@ A vertical cost comparison of a whimsical Thanksgiving turkey-heist animation re
 | | |
 |---|---|
 | Models | [MAGI-2](../README.md) vs [Seedance 2.5](https://github.com/evalcases/awesome-seedance-2-5-cases) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
+| Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@sunitapivs](https://x.com/sunitapivs) |
 | Original post | 11k views · 91 likes · 84 reposts · 20 bookmarks · 2 replies (as of 2026-12-08) |
 

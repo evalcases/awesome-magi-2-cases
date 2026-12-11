@@ -7,7 +7,7 @@ ai_lifehack55 compared Wan3.0 and MAGI-2 on the same posing-burst fashion-film p
 | | |
 |---|---|
 | Models | [Wan3.0](https://www.evalcases.com/models/wan3-0) vs [MAGI-2](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
+| Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@ai_lifehack55](https://x.com/ai_lifehack55) |
 | Original post | 12k views · 188 likes · 24 reposts · 50 bookmarks · 8 replies (as of 2026-12-08) |
 
