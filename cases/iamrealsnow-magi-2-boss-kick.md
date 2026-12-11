@@ -7,7 +7,7 @@ A cinematic rooftop fight made with MAGI-2 on Pollo AI, ending with one kick.
 | | |
 |---|---|
 | Model | [MAGI-2](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@iamrealsnow](https://x.com/iamrealsnow) |
 | Original post | 8.2k views · 113 likes · 4 reposts · 2 bookmarks · 35 replies (as of 2026-12-11) |
 

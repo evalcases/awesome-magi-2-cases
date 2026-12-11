@@ -7,9 +7,9 @@ yaya90n5 remade a morning greeting short of Gyaru-ko cooking pancakes with MAGI-
 | | |
 |---|---|
 | Model | [MAGI-2](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@yaya90n5](https://x.com/yaya90n5) |
-| Original post | 2.3k views · 79 likes · 8 reposts · 10 bookmarks · 10 replies (as of 2026-12-08) |
+| Original post | 2.6k views · 88 likes · 9 reposts · 10 bookmarks · 10 replies (as of 2026-12-11) |
 
 ## Output
 

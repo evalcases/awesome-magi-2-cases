@@ -7,7 +7,7 @@ A fast-paced OpenArt montage showcasing MAGI-2 1080p generation across live-acti
 | | |
 |---|---|
 | Model | [MAGI-2](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@codecloude](https://x.com/codecloude) |
 | Original post | 5.1k views · 78 likes · 5 reposts · 135 bookmarks · 2 replies (as of 2026-12-08) |
 

@@ -7,7 +7,7 @@ A test shot of a robot-repair-shop anime scene generated with MAGI-2. Dialogue a
 | | |
 |---|---|
 | Model | [MAGI-2](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@ICO_AIvideo](https://x.com/ICO_AIvideo) |
 | Original post | 26k views · 136 likes · 9 reposts · 60 bookmarks · 1 replies (as of 2026-12-11) |
 
