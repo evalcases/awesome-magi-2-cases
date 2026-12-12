@@ -9,7 +9,7 @@ AI_GIRL_DESIGN generated a mobile-game-ad-style video with MAGI2 on AZ8, splitti
 | Model | [MAGI-2](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@AI_GIRL_DESIGN](https://x.com/AI_GIRL_DESIGN) |
-| Original post | 3.4k views · 66 likes · 5 reposts · 14 bookmarks · 7 replies (as of 2026-12-11) |
+| Original post | 3.5k views · 66 likes · 5 reposts · 14 bookmarks · 7 replies (as of 2026-12-12) |
 
 ## Output
 

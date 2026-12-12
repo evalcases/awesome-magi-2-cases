@@ -9,7 +9,7 @@
 | Model | [MAGI-2](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@8co28](https://x.com/8co28) |
-| Original post | 107k views · 3.5k likes · 142 reposts · 1.4k bookmarks · 1 replies (as of 2026-12-11) |
+| Original post | 108k views · 3.5k likes · 142 reposts · 1.4k bookmarks · 1 replies (as of 2026-12-12) |
 
 ## Output
 
