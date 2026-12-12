@@ -9,7 +9,7 @@ The author used MAGI-2 to make a 20-second 9:16 Tokyo street comedy about a silv
 | Model | [MAGI-2](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@wquguru](https://x.com/wquguru) |
-| Original post | 12k views · 29 likes · 1 reposts · 18 bookmarks · 6 replies (as of 2026-12-11) |
+| Original post | 12k views · 29 likes · 1 reposts · 18 bookmarks · 6 replies (as of 2026-12-12) |
 
 ## Prompt
 

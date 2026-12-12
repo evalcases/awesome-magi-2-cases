@@ -9,7 +9,7 @@ lgwny0120 used YouArt MAGI-2 Reference to make a 13-second kitchen short: a coup
 | Model | [MAGI-2](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@lgwny0120](https://x.com/lgwny0120) |
-| Original post | 11k views · 15 likes · 3 reposts · 11 bookmarks · 8 replies (as of 2026-12-11) |
+| Original post | 11k views · 15 likes · 3 reposts · 11 bookmarks · 8 replies (as of 2026-12-12) |
 
 ## Prompt
 
