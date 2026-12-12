@@ -9,7 +9,7 @@ iamsofiaijaz shares a Magi 2 clip made on Manto of a mother and child resting on
 | Model | [MAGI-2](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@iamsofiaijaz](https://x.com/iamsofiaijaz) |
-| Original post | 20k views · 197 likes · 18 reposts · 26 bookmarks · 29 replies (as of 2026-12-11) |
+| Original post | 20k views · 197 likes · 18 reposts · 26 bookmarks · 29 replies (as of 2026-12-12) |
 
 ## Output
 
