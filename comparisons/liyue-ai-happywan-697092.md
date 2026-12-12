@@ -9,7 +9,7 @@
 | Models | [HappyWan](https://github.com/evalcases/awesome-happywan-cases) vs [Seedance 2.5](https://github.com/evalcases/awesome-seedance-2-5-cases) vs [MAGI-2](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@liyue_ai](https://x.com/liyue_ai) |
-| Original post | 8.4k views · 22 likes · 2 reposts · 15 bookmarks · 5 replies (as of 2026-12-11) |
+| Original post | 8.6k views · 22 likes · 2 reposts · 15 bookmarks · 5 replies (as of 2026-12-12) |
 
 ## Side-by-side output
 

@@ -9,7 +9,7 @@
 | Model | [MAGI-2](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@johnAGI168](https://x.com/johnAGI168) |
-| Original post | 163k views · 693 likes · 34 reposts · 292 bookmarks · 3 replies (as of 2026-12-11) |
+| Original post | 167k views · 704 likes · 36 reposts · 299 bookmarks · 3 replies (as of 2026-12-12) |
 
 ## Prompt
 
