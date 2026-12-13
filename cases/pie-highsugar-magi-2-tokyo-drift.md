@@ -9,7 +9,7 @@ pie_highsugar tested MAGI-2 with a character sheet on a short Tokyo Drift-style 
 | Model | [MAGI-2](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@pie_highsugar](https://x.com/pie_highsugar) |
-| Original post | 27k views · 606 likes · 75 reposts · 156 bookmarks · 10 replies (as of 2026-12-12) |
+| Original post | 27k views · 612 likes · 75 reposts · 157 bookmarks · 10 replies (as of 2026-12-13) |
 
 ## Output
 
