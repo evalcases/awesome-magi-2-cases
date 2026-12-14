@@ -52,7 +52,7 @@ MAGI-2 side by side with other models. Each comparison also appears in the other
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/nicravesh-happywan-vs-magi-2-street-vortex"><img src="assets/thumbs/nicravesh-happywan-vs-magi-2-street-vortex.jpg" width="200" alt="HappyWan vs MAGI-2: Street Water Vortex"></a><br><a href="comparisons/nicravesh-happywan-vs-magi-2-street-vortex.md">HappyWan vs MAGI-2: Street Water Vortex</a> · 👍 75</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/liyue-ai-happywan-697092"><img src="assets/thumbs/liyue-ai-happywan-697092.jpg" width="200" alt="HappyWan、Seedance 2.5 和 MAGI-2 同提示词对比"></a><br><a href="comparisons/liyue-ai-happywan-697092.md">HappyWan、Seedance 2.5 和 MAGI-2 同提示词对比</a> · 👍 22</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/liyue-ai-happywan-697092"><img src="assets/thumbs/liyue-ai-happywan-697092.jpg" width="200" alt="HappyWan、Seedance 2.5 和 MAGI-2 同提示词对比"></a><br><a href="comparisons/liyue-ai-happywan-697092.md">HappyWan、Seedance 2.5 和 MAGI-2 同提示词对比</a> · 👍 23</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ddjcxx-happywan-magi-2-seedance-flash-stacked"><img src="assets/thumbs/ddjcxx-happywan-magi-2-seedance-flash-stacked.jpg" width="200" alt="HappyWan vs MAGI-2 vs Seedance 2.5 Flash: same prompt"></a><br><a href="comparisons/ddjcxx-happywan-magi-2-seedance-flash-stacked.md">HappyWan vs MAGI-2 vs Seedance 2.5 Flash: same prompt</a> · 👍 7</td>
 </tr>
 </table>
