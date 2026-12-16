@@ -8,7 +8,7 @@ The best real-world MAGI-2 outputs people posted, picked by [EvalCases](https://
 **Released:** 2026-08-04  
 **On EvalCases:** https://www.evalcases.com/models/magi-2
 
-## Cases (17)
+## Cases (18)
 
 <table>
 <tr>
@@ -26,16 +26,17 @@ The best real-world MAGI-2 outputs people posted, picked by [EvalCases](https://
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/iam-mian7-magi-2-skiing-flirting"><img src="assets/thumbs/iam-mian7-magi-2-skiing-flirting.jpg" width="200" alt="MAGI-2 Skiing Skills Zero, Flirting Ten"></a><br><a href="cases/iam-mian7-magi-2-skiing-flirting.md">MAGI-2 Skiing Skills Zero, Flirting Ten</a> · 👍 242</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/iamsofiaijaz-magi-2-mothers-love-desert"><img src="assets/thumbs/iamsofiaijaz-magi-2-mothers-love-desert.jpg" width="200" alt="Magi 2: A Mother's Love in the Desert"></a><br><a href="cases/iamsofiaijaz-magi-2-mothers-love-desert.md">Magi 2: A Mother's Love in the Desert</a> · 👍 197</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/lantern-forest-scene-before-after-magi-2"><img src="assets/thumbs/lantern-forest-scene-before-after-magi-2.jpg" width="200" alt="Lantern Forest Scene Before and After Revision"></a><br><a href="cases/lantern-forest-scene-before-after-magi-2.md">Lantern Forest Scene Before and After Revision</a> · 👍 241</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/robber-falls-in-love-at-checkout"><img src="assets/thumbs/robber-falls-in-love-at-checkout.jpg" width="200" alt="Robber falls in love at the checkout counter"></a><br><a href="cases/robber-falls-in-love-at-checkout.md">Robber falls in love at the checkout counter</a> · 👍 228</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/iamrealsnow-magi-2-boss-kick"><img src="assets/thumbs/iamrealsnow-magi-2-boss-kick.jpg" width="200" alt="MAGI-2 Boss Fight Ended With One Kick"></a><br><a href="cases/iamrealsnow-magi-2-boss-kick.md">MAGI-2 Boss Fight Ended With One Kick</a> · 👍 111</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/iamrealsnow-magi-2-boss-kick"><img src="assets/thumbs/iamrealsnow-magi-2-boss-kick.jpg" width="200" alt="MAGI-2 Boss Fight Ended With One Kick"></a><br><a href="cases/iamrealsnow-magi-2-boss-kick.md">MAGI-2 Boss Fight Ended With One Kick</a> · 👍 111</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/yaya90n5-magi-2-pancake-gyaruko"><img src="assets/thumbs/yaya90n5-magi-2-pancake-gyaruko.jpg" width="200" alt="MAGI-2: Gyaru-ko Making Pancakes Morning Greeting"></a><br><a href="cases/yaya90n5-magi-2-pancake-gyaruko.md">MAGI-2: Gyaru-ko Making Pancakes Morning Greeting</a> · 👍 90</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ai-girl-design-magi2-mobile-game-ad"><img src="assets/thumbs/ai-girl-design-magi2-mobile-game-ad.jpg" width="200" alt="MAGI-2 Mobile Game Ad-Style Short"></a><br><a href="cases/ai-girl-design-magi2-mobile-game-ad.md">MAGI-2 Mobile Game Ad-Style Short</a> · 👍 70</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/wquguru-magi-2-tokyo-magic-mirror-van"><img src="assets/thumbs/wquguru-magi-2-tokyo-magic-mirror-van.jpg" width="200" alt="MAGI-2 Tokyo Street Comedy 魔镜号"></a><br><a href="cases/wquguru-magi-2-tokyo-magic-mirror-van.md">MAGI-2 Tokyo Street Comedy 魔镜号</a> · 👍 29</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/magi-2-red-fox-snowy-path-sample"><img src="assets/thumbs/magi-2-red-fox-snowy-path-sample.jpg" width="200" alt="Red fox walking toward the camera on a snowy forest path"></a><br><a href="cases/magi-2-red-fox-snowy-path-sample.md">Red fox walking toward the camera on a snowy forest path</a> · 👍 43</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/magi-2-red-fox-snowy-path-sample"><img src="assets/thumbs/magi-2-red-fox-snowy-path-sample.jpg" width="200" alt="Red fox walking toward the camera on a snowy forest path"></a><br><a href="cases/magi-2-red-fox-snowy-path-sample.md">Red fox walking toward the camera on a snowy forest path</a> · 👍 43</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/lgwny0120-magi-2-turkey-kitchen-short"><img src="assets/thumbs/lgwny0120-magi-2-turkey-kitchen-short.jpg" width="200" alt="MAGI-2: Stuffing a Turkey, Then a Hug in the Kitchen"></a><br><a href="cases/lgwny0120-magi-2-turkey-kitchen-short.md">MAGI-2: Stuffing a Turkey, Then a Hug in the Kitchen</a> · 👍 15</td>
 </tr>
 </table>
@@ -47,7 +48,7 @@ MAGI-2 side by side with other models. Each comparison also appears in the other
 <table>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ai-lifehack55-wan3-0-vs-magi-2-posing-burst"><img src="assets/thumbs/ai-lifehack55-wan3-0-vs-magi-2-posing-burst.jpg" width="200" alt="Wan3.0 vs MAGI-2 Posing Burst Fashion Film"></a><br><a href="comparisons/ai-lifehack55-wan3-0-vs-magi-2-posing-burst.md">Wan3.0 vs MAGI-2 Posing Burst Fashion Film</a> · 👍 195</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/calico-cat-fights-bodyguards-side-by-side"><img src="assets/thumbs/calico-cat-fights-bodyguards-side-by-side.jpg" width="200" alt="Calico cat fights five bodyguards, side by side"></a><br><a href="comparisons/calico-cat-fights-bodyguards-side-by-side.md">Calico cat fights five bodyguards, side by side</a> · 👍 193</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/calico-cat-fights-bodyguards-side-by-side"><img src="assets/thumbs/calico-cat-fights-bodyguards-side-by-side.jpg" width="200" alt="Calico cat fights five bodyguards, side by side"></a><br><a href="comparisons/calico-cat-fights-bodyguards-side-by-side.md">Calico cat fights five bodyguards, side by side</a> · 👍 195</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/thanksgiving-turkey-heist-comparison"><img src="assets/thumbs/thanksgiving-turkey-heist-comparison.jpg" width="200" alt="Thanksgiving Turkey Heist Comparison"></a><br><a href="comparisons/thanksgiving-turkey-heist-comparison.md">Thanksgiving Turkey Heist Comparison</a> · 👍 91</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/nicravesh-happywan-vs-magi-2-street-vortex"><img src="assets/thumbs/nicravesh-happywan-vs-magi-2-street-vortex.jpg" width="200" alt="HappyWan vs MAGI-2: Street Water Vortex"></a><br><a href="comparisons/nicravesh-happywan-vs-magi-2-street-vortex.md">HappyWan vs MAGI-2: Street Water Vortex</a> · 👍 75</td>
 </tr>
