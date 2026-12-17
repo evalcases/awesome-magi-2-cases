@@ -24,7 +24,7 @@ The best real-world MAGI-2 outputs people posted, picked by [EvalCases](https://
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ico-aivideo-magi-2-robot-repair-anime"><img src="assets/thumbs/ico-aivideo-magi-2-robot-repair-anime.jpg" width="200" alt="MAGI-2 Robot Repair Shop Anime Test Scene"></a><br><a href="cases/ico-aivideo-magi-2-robot-repair-anime.md">MAGI-2 Robot Repair Shop Anime Test Scene</a> · 👍 138</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/iam-mian7-magi-2-skiing-flirting"><img src="assets/thumbs/iam-mian7-magi-2-skiing-flirting.jpg" width="200" alt="MAGI-2 Skiing Skills Zero, Flirting Ten"></a><br><a href="cases/iam-mian7-magi-2-skiing-flirting.md">MAGI-2 Skiing Skills Zero, Flirting Ten</a> · 👍 242</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/iam-mian7-magi-2-skiing-flirting"><img src="assets/thumbs/iam-mian7-magi-2-skiing-flirting.jpg" width="200" alt="MAGI-2 Skiing Skills Zero, Flirting Ten"></a><br><a href="cases/iam-mian7-magi-2-skiing-flirting.md">MAGI-2 Skiing Skills Zero, Flirting Ten</a> · 👍 237</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/iamsofiaijaz-magi-2-mothers-love-desert"><img src="assets/thumbs/iamsofiaijaz-magi-2-mothers-love-desert.jpg" width="200" alt="Magi 2: A Mother's Love in the Desert"></a><br><a href="cases/iamsofiaijaz-magi-2-mothers-love-desert.md">Magi 2: A Mother's Love in the Desert</a> · 👍 198</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/lantern-forest-scene-before-after-magi-2"><img src="assets/thumbs/lantern-forest-scene-before-after-magi-2.jpg" width="200" alt="Lantern Forest Scene Before and After Revision"></a><br><a href="cases/lantern-forest-scene-before-after-magi-2.md">Lantern Forest Scene Before and After Revision</a> · 👍 241</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/robber-falls-in-love-at-checkout"><img src="assets/thumbs/robber-falls-in-love-at-checkout.jpg" width="200" alt="Robber falls in love at the checkout counter"></a><br><a href="cases/robber-falls-in-love-at-checkout.md">Robber falls in love at the checkout counter</a> · 👍 222</td>
@@ -60,7 +60,7 @@ MAGI-2 side by side with other models. Each comparison also appears in the other
 
 ## What gets in
 
-Only good cases: ones EvalCases marked amazing or featured, or whose original post earned at least 100 points (likes + 2 × bookmarks).
+Only good cases: ones whose original post reached our likes, views or heat bar (at least 100 points, likes + 2 × bookmarks).
 
 ## Credit and removal
 
