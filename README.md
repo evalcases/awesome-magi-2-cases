@@ -8,7 +8,7 @@ The best real-world MAGI-2 outputs people posted, picked by [EvalCases](https://
 **Released:** 2026-08-04  
 **On EvalCases:** https://www.evalcases.com/models/magi-2
 
-## Cases (18)
+## Cases (19)
 
 <table>
 <tr>
@@ -33,9 +33,10 @@ The best real-world MAGI-2 outputs people posted, picked by [EvalCases](https://
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/iamrealsnow-magi-2-boss-kick"><img src="assets/thumbs/iamrealsnow-magi-2-boss-kick.jpg" width="200" alt="MAGI-2 Boss Fight Ended With One Kick"></a><br><a href="cases/iamrealsnow-magi-2-boss-kick.md">MAGI-2 Boss Fight Ended With One Kick</a> · 👍 109</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/yaya90n5-magi-2-pancake-gyaruko"><img src="assets/thumbs/yaya90n5-magi-2-pancake-gyaruko.jpg" width="200" alt="MAGI-2: Gyaru-ko Making Pancakes Morning Greeting"></a><br><a href="cases/yaya90n5-magi-2-pancake-gyaruko.md">MAGI-2: Gyaru-ko Making Pancakes Morning Greeting</a> · 👍 90</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ai-girl-design-magi2-mobile-game-ad"><img src="assets/thumbs/ai-girl-design-magi2-mobile-game-ad.jpg" width="200" alt="MAGI-2 Mobile Game Ad-Style Short"></a><br><a href="cases/ai-girl-design-magi2-mobile-game-ad.md">MAGI-2 Mobile Game Ad-Style Short</a> · 👍 70</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/wquguru-magi-2-tokyo-magic-mirror-van"><img src="assets/thumbs/wquguru-magi-2-tokyo-magic-mirror-van.jpg" width="200" alt="MAGI-2 Tokyo Street Comedy 魔镜号"></a><br><a href="cases/wquguru-magi-2-tokyo-magic-mirror-van.md">MAGI-2 Tokyo Street Comedy 魔镜号</a> · 👍 29</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/yes-sir-office-micro-drama-magi-2"><img src="assets/thumbs/yes-sir-office-micro-drama-magi-2.jpg" width="200" alt="&quot;Yes, Sir&quot;: Office Micro Drama"></a><br><a href="cases/yes-sir-office-micro-drama-magi-2.md">&quot;Yes, Sir&quot;: Office Micro Drama</a> · 👍 53</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/wquguru-magi-2-tokyo-magic-mirror-van"><img src="assets/thumbs/wquguru-magi-2-tokyo-magic-mirror-van.jpg" width="200" alt="MAGI-2 Tokyo Street Comedy 魔镜号"></a><br><a href="cases/wquguru-magi-2-tokyo-magic-mirror-van.md">MAGI-2 Tokyo Street Comedy 魔镜号</a> · 👍 29</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/magi-2-red-fox-snowy-path-sample"><img src="assets/thumbs/magi-2-red-fox-snowy-path-sample.jpg" width="200" alt="Red fox walking toward the camera on a snowy forest path"></a><br><a href="cases/magi-2-red-fox-snowy-path-sample.md">Red fox walking toward the camera on a snowy forest path</a> · 👍 43</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/lgwny0120-magi-2-turkey-kitchen-short"><img src="assets/thumbs/lgwny0120-magi-2-turkey-kitchen-short.jpg" width="200" alt="MAGI-2: Stuffing a Turkey, Then a Hug in the Kitchen"></a><br><a href="cases/lgwny0120-magi-2-turkey-kitchen-short.md">MAGI-2: Stuffing a Turkey, Then a Hug in the Kitchen</a> · 👍 15</td>
 </tr>
