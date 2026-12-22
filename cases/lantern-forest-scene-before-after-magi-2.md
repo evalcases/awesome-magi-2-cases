@@ -9,7 +9,7 @@ A before-and-after of a lantern forest scene with a chibi character: the first v
 | Model | [MAGI-2](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@RatteSub](https://x.com/RatteSub) |
-| Original post | 17k views · 248 likes · 28 reposts · 1 bookmarks · 22 replies (as of 2026-12-21) |
+| Original post | 17k views · 248 likes · 28 reposts · 1 bookmarks · 22 replies (as of 2026-12-22) |
 
 ## Output
 
