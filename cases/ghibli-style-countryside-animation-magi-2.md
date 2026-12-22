@@ -9,7 +9,7 @@ A hand-drawn-style countryside animation made in 1080p with MAGI-2 on Manus, sho
 | Model | [MAGI-2](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@HeyAbhishek](https://x.com/HeyAbhishek) |
-| Original post | 10k views · 59 likes · 10 reposts · 41 bookmarks · 3 replies (as of 2026-12-21) |
+| Original post | 10k views · 59 likes · 10 reposts · 41 bookmarks · 3 replies (as of 2026-12-22) |
 
 ## Output
 
