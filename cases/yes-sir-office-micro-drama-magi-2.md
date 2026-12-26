@@ -9,7 +9,7 @@ A micro drama titled "Yes, Sir" set in a glass office, with video production by 
 | Model | [MAGI-2](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@theaicanteen](https://x.com/theaicanteen) |
-| Original post | 39k views · 60 likes · 1 reposts · 9 bookmarks · 2 replies (as of 2026-12-25) |
+| Original post | 40k views · 61 likes · 1 reposts · 10 bookmarks · 2 replies (as of 2026-12-26) |
 
 ## Output
 
