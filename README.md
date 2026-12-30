@@ -16,12 +16,12 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 - **[Full prompt included] Wan3.0 vs MAGI-2 Posing Burst Fashion Film** — Comparison · [View & copy prompt](https://www.evalcases.com/cases/ai-lifehack55-wan3-0-vs-magi-2-posing-burst)
 - **[Full prompt included] Robber falls in love at the checkout counter** — MAGI-2 · video-daily-comedy · [View & copy prompt](https://www.evalcases.com/cases/robber-falls-in-love-at-checkout)
 - **[Full prompt included] HappyWan vs MAGI-2: Street Water Vortex** — Comparison · [View & copy prompt](https://www.evalcases.com/cases/nicravesh-happywan-vs-magi-2-street-vortex)
+- **[Full prompt included] Woman Drinking Coffee in a Cafe** — MAGI-2 · video-daily-comedy · [View & copy prompt](https://www.evalcases.com/cases/woman-drinking-coffee-in-a-cafe)
 - **[Full prompt included] MAGI-2 Tokyo Street Comedy 魔镜号** — MAGI-2 · video-daily-comedy · [View & copy prompt](https://www.evalcases.com/cases/wquguru-magi-2-tokyo-magic-mirror-van)
 - **[Full prompt included] Red fox walking toward the camera on a snowy forest path** — MAGI-2 · video-daily-comedy · [View & copy prompt](https://www.evalcases.com/cases/magi-2-red-fox-snowy-path-sample)
 - **[Full prompt included] HappyWan、Seedance 2.5 和 MAGI-2 同提示词对比** — Comparison · [View & copy prompt](https://www.evalcases.com/cases/liyue-ai-happywan-697092)
-- **[Full prompt included] MAGI-2: Stuffing a Turkey, Then a Hug in the Kitchen** — MAGI-2 · video-daily-comedy · [View & copy prompt](https://www.evalcases.com/cases/lgwny0120-magi-2-turkey-kitchen-short)
 
-## Cases (20)
+## Cases (21)
 
 <table>
 <tr>
@@ -43,15 +43,18 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ghibli-style-countryside-animation-magi-2"><img src="assets/thumbs/ghibli-style-countryside-animation-magi-2.jpg" width="200" alt="Countryside Animation of a Boy Flying a Kite and Fishing"></a><br><a href="cases/ghibli-style-countryside-animation-magi-2.md">Countryside Animation of a Boy Flying a Kite and Fishing</a> · 👍 59</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/woman-drinking-coffee-in-a-cafe"><img src="assets/thumbs/woman-drinking-coffee-in-a-cafe.jpg" width="200" alt="Woman Drinking Coffee in a Cafe"></a><br><a href="cases/woman-drinking-coffee-in-a-cafe.md">Woman Drinking Coffee in a Cafe</a> · 👍 64<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/iamrealsnow-magi-2-boss-kick"><img src="assets/thumbs/iamrealsnow-magi-2-boss-kick.jpg" width="200" alt="MAGI-2 Boss Fight Ended With One Kick"></a><br><a href="cases/iamrealsnow-magi-2-boss-kick.md">MAGI-2 Boss Fight Ended With One Kick</a> · 👍 109</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/yaya90n5-magi-2-pancake-gyaruko"><img src="assets/thumbs/yaya90n5-magi-2-pancake-gyaruko.jpg" width="200" alt="MAGI-2: Gyaru-ko Making Pancakes Morning Greeting"></a><br><a href="cases/yaya90n5-magi-2-pancake-gyaruko.md">MAGI-2: Gyaru-ko Making Pancakes Morning Greeting</a> · 👍 90</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ai-girl-design-magi2-mobile-game-ad"><img src="assets/thumbs/ai-girl-design-magi2-mobile-game-ad.jpg" width="200" alt="MAGI-2 Mobile Game Ad-Style Short"></a><br><a href="cases/ai-girl-design-magi2-mobile-game-ad.md">MAGI-2 Mobile Game Ad-Style Short</a> · 👍 70</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/yes-sir-office-micro-drama-magi-2"><img src="assets/thumbs/yes-sir-office-micro-drama-magi-2.jpg" width="200" alt="&quot;Yes, Sir&quot;: Office Micro Drama"></a><br><a href="cases/yes-sir-office-micro-drama-magi-2.md">&quot;Yes, Sir&quot;: Office Micro Drama</a> · 👍 61</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/yes-sir-office-micro-drama-magi-2"><img src="assets/thumbs/yes-sir-office-micro-drama-magi-2.jpg" width="200" alt="&quot;Yes, Sir&quot;: Office Micro Drama"></a><br><a href="cases/yes-sir-office-micro-drama-magi-2.md">&quot;Yes, Sir&quot;: Office Micro Drama</a> · 👍 61</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/woman-drinking-coffee-on-sunset-train"><img src="assets/thumbs/woman-drinking-coffee-on-sunset-train.jpg" width="200" alt="Woman Drinking Coffee on a Train at Sunset"></a><br><a href="cases/woman-drinking-coffee-on-sunset-train.md">Woman Drinking Coffee on a Train at Sunset</a> · 👍 34</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/wquguru-magi-2-tokyo-magic-mirror-van"><img src="assets/thumbs/wquguru-magi-2-tokyo-magic-mirror-van.jpg" width="200" alt="MAGI-2 Tokyo Street Comedy 魔镜号"></a><br><a href="cases/wquguru-magi-2-tokyo-magic-mirror-van.md">MAGI-2 Tokyo Street Comedy 魔镜号</a> · 👍 29<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/magi-2-red-fox-snowy-path-sample"><img src="assets/thumbs/magi-2-red-fox-snowy-path-sample.jpg" width="200" alt="Red fox walking toward the camera on a snowy forest path"></a><br><a href="cases/magi-2-red-fox-snowy-path-sample.md">Red fox walking toward the camera on a snowy forest path</a> · 👍 43<br><small>Full prompt included</small></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/lgwny0120-magi-2-turkey-kitchen-short"><img src="assets/thumbs/lgwny0120-magi-2-turkey-kitchen-short.jpg" width="200" alt="MAGI-2: Stuffing a Turkey, Then a Hug in the Kitchen"></a><br><a href="cases/lgwny0120-magi-2-turkey-kitchen-short.md">MAGI-2: Stuffing a Turkey, Then a Hug in the Kitchen</a> · 👍 15<br><small>Full prompt included</small></td>
 </tr>
 </table>
