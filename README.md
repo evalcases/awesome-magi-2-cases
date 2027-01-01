@@ -21,7 +21,7 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 - **[Full prompt included] Red fox walking toward the camera on a snowy forest path** — MAGI-2 · video-daily-comedy · [View & copy prompt](https://www.evalcases.com/cases/magi-2-red-fox-snowy-path-sample)
 - **[Full prompt included] HappyWan、Seedance 2.5 和 MAGI-2 同提示词对比** — Comparison · [View & copy prompt](https://www.evalcases.com/cases/liyue-ai-happywan-697092)
 
-## Cases (21)
+## Cases (22)
 
 <table>
 <tr>
@@ -56,6 +56,7 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/lgwny0120-magi-2-turkey-kitchen-short"><img src="assets/thumbs/lgwny0120-magi-2-turkey-kitchen-short.jpg" width="200" alt="MAGI-2: Stuffing a Turkey, Then a Hug in the Kitchen"></a><br><a href="cases/lgwny0120-magi-2-turkey-kitchen-short.md">MAGI-2: Stuffing a Turkey, Then a Hug in the Kitchen</a> · 👍 15<br><small>Full prompt included</small></td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/melon-pan-versus-strawberry-pie-debate"><img src="assets/thumbs/melon-pan-versus-strawberry-pie-debate.jpg" width="200" alt="Epic Debate Over Melon Pan and Strawberry Pie"></a><br><a href="cases/melon-pan-versus-strawberry-pie-debate.md">Epic Debate Over Melon Pan and Strawberry Pie</a> · 👍 9</td>
 </tr>
 </table>
 
